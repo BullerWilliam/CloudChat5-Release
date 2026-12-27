@@ -4,7 +4,7 @@ This repository is for official desktop release downloads and signed update mani
 
 ## Downloads
 
-Go to [Releases](https://github.com/BullerWilliam/CloudChat5-Release/releases) for Windows x64, Intel Mac (x64), Apple Silicon Mac (arm64) and Linux x64 packages. [Version 0.1.0 is available](https://github.com/BullerWilliam/CloudChat5-Release/releases/tag/v0.1.0). All four public ZIP downloads have been independently SHA-256 verified.
+Go to [Releases](https://github.com/BullerWilliam/CloudChat5-Release/releases) for Windows x64, Intel Mac (x64), Apple Silicon Mac (arm64) and Linux x64 packages. [Version 0.1.1 is recommended](https://github.com/BullerWilliam/CloudChat5-Release/releases/tag/v0.1.1). All four public ZIP downloads have been independently SHA-256 verified. This patch fixes compressed manifest responses; v0.1.0 users may need to download the update manually once.
 
 Extract the Windows ZIP and open `CloudChat 5.exe`. For a Mac ZIP, extract the application and open it. For Linux, extract the ZIP and run `./cloudchat5` from the extracted folder. Linux updates are manual downloads for now. The initial packages are unsigned at the operating-system level, and the installer is never started automatically by CloudChat.
 

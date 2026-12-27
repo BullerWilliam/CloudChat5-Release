@@ -11,3 +11,7 @@ Extract the Windows ZIP and open `CloudChat 5.exe`. For a Mac ZIP, extract the a
 ## Update integrity
 
 Windows and macOS CloudChat builds check their platform-specific signed manifest in `manifests/` and verifies the Ed25519 signature, version, expiry, exact repository/tag URL, package size and SHA-256 digest before allowing an explicit download. No private signing keys are stored in this repository.
+
+## Creator and release verification
+
+CloudChat 5 is created and published by **BullerWilliam**. The four v0.1.1 archives are covered by the project's Ed25519 [signed publisher manifest](verification/v0.1.1.json) and [public verification key](verification/public-key.pem). Decode the base64url `payload` and `signature`, verify the signature against the public key, then compare the downloaded artifact's SHA-256 and exact size with the signed payload. This confirms integrity under the project's key; it is not Windows Authenticode, Apple Developer ID notarization, or third-party identity validation.

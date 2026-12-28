@@ -1,24 +1,38 @@
 # CloudChat 5 Releases
 
-Official CloudChat 5 installers and signed update manifests. Application and API source are maintained separately.
+Official CloudChat 5 installers and signed desktop update manifests. The application and API source are maintained separately.
 
-## Downloads
+## Current release
 
-Use the [official download page](https://cloudchat5-api.peakstuff.workers.dev/download) or [version 0.1.4](https://github.com/BullerWilliam/CloudChat5-Release/releases/tag/v0.1.4).
+**[CloudChat 5 v0.1.8](https://github.com/BullerWilliam/CloudChat5-Release/releases/tag/v0.1.8)** is available for Windows x64, macOS Intel and Apple Silicon, Linux x64, and Android. See the [official download page](https://cloudchat5-api.peakstuff.workers.dev/download) for platform-specific installers; the [web app](https://cloudchat5-api.peakstuff.workers.dev/app/) is also available.
 
-- Windows (x64): setup EXE
-- macOS (Intel or Apple Silicon): DMG
-- Linux (x64): per-user installer
-- Android (8 or later): APK
+### One-time upgrade notes
 
-CloudChat is also available [in your browser](https://cloudchat5-api.peakstuff.workers.dev/app/). Passkey sign-in is available in the web app. Google and Discord sign-in require provider setup.
+- **Windows, macOS and Linux:** v0.1.8 uses a replacement Ed25519 update key and the separate `manifests-v2/` namespace. Older desktop builds pin the previous key and old `manifests/` paths, so they cannot automatically verify this key rotation. Download and install the matching v0.1.8 installer manually once. Subsequent signed update checks use the new key and namespace; installing still requires a manual step.
+- **Android:** Before replacing an older APK, first make sure you can sign in to the CloudChat account. The v0.1.8 release instructions require uninstalling the old APK before installing the new one; sign in again afterward. Account data is stored on the server, while local app settings and sign-in state may reset.
 
-Desktop installers may display an operating-system security warning. Android users can install future APK releases to update. Native Windows, macOS and Android launch testing has not yet been verified.
+### Downloads
 
-## Update integrity and creator
+The v0.1.8 release assets are:
 
-CloudChat 5 is created and published by **BullerWilliam**.
+- Windows x64 installer: `CloudChat5-0.1.8-win-x64-setup.exe`
+- macOS Intel installer: `CloudChat5-0.1.8-mac-x64.dmg`
+- macOS Apple Silicon installer: `CloudChat5-0.1.8-mac-arm64.dmg`
+- Linux x64 per-user installer: `CloudChat5-0.1.8-linux-x64-install.sh`
+- Android APK: `CloudChat5-0.1.8-android.apk`
+- Desktop update payload archives: `CloudChat5-0.1.8-win-x64.zip`, `CloudChat5-0.1.8-mac-x64.zip`, `CloudChat5-0.1.8-mac-arm64.zip`, and `CloudChat5-0.1.8-linux-x64.zip`. These ZIPs are not the normal install path.
 
-The nine published v0.1.4 installers and update archives have been independently SHA-256 verified and are covered by the [signed publisher manifest](verification/v0.1.4.json). Use the [public verification key](verification/public-key.pem) to verify the Ed25519 signature over the decoded base64url payload, then compare the downloaded artifact's size and SHA-256 digest. This confirms integrity under the project's key; it does not represent operating-system code signing or independent identity verification.
+Windows/macOS operating-system publisher warnings may appear because trusted OS code signing is not included. Native Windows, macOS and Android installation/launch have not yet been verified.
 
-Windows and macOS builds can check the signed manifests in `manifests/` and verify downloaded ZIP payloads. Installation remains manual; Linux and Android updates use their installers. Private signing keys are never stored in this repository.
+## Update integrity and signing-key generations
+
+CloudChat 5 is created and released by **BullerWilliam**. Desktop v0.1.8 pins Ed25519 key ID `cc5-ed25519-5241882506d2a536` in the client and reads only the v2 raw paths:
+
+- `https://raw.githubusercontent.com/BullerWilliam/CloudChat5-Release/main/manifests-v2/win32-x64.json`
+- `https://raw.githubusercontent.com/BullerWilliam/CloudChat5-Release/main/manifests-v2/darwin-x64.json`
+- `https://raw.githubusercontent.com/BullerWilliam/CloudChat5-Release/main/manifests-v2/darwin-arm64.json`
+- `https://raw.githubusercontent.com/BullerWilliam/CloudChat5-Release/main/manifests-v2/linux-x64.json`
+
+Keep the v2 public verification key separate at `verification/public-key-v2.pem`; do not overwrite or remove the legacy `verification/public-key.pem` or v1 `manifests/` files. Older clients stay pinned to their original namespace/key. The v2 public-key file should match the Ed25519 PEM embedded in the v0.1.8 desktop source. This integrity signature verifies the release metadata and artifact digest under the pinned project key; it is not OS code signing or independent identity verification. Private signing keys must never be stored in this repository.
+
+The four v2 manifests have been verified against the public v0.1.8 Windows x64, macOS Intel, macOS Apple Silicon, and Linux x64 ZIP bytes. See [the nine-file verification receipt](verification/v0.1.8.json) for exact SHA-256 digests and sizes. The old manifest and key paths are retained for compatibility; they do not enable older clients to trust the replacement key.

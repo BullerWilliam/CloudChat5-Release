@@ -1,0 +1,70 @@
+{
+  "version": "0.1.14",
+  "releaseId": 501429978,
+  "files": [
+    {
+      "name": "CloudChat5-0.1.14-android.apk",
+      "size": 57938,
+      "sha256": "87868274c299632d01ec21659f33506bc352c860afbfa5a84c3d52b9a9eabf66",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-android.apk",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-linux-x64-install.sh",
+      "size": 128492771,
+      "sha256": "ddc768ef83a89c0e505c33c8bd9f006d03460e81414e2115d81673038765d5bc",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-linux-x64-install.sh",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-linux-x64.zip",
+      "size": 128412835,
+      "sha256": "4e6de98c4b88c2f812a46228916dc4296ece59f7d731d6f2fb47085268c4583b",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-linux-x64.zip",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-mac-arm64.dmg",
+      "size": 131364844,
+      "sha256": "b26d68f8623728b125e61f2b560bbcb7de8c44fa562607b22d44cc8fcd0a34ff",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-mac-arm64.dmg",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-mac-arm64.zip",
+      "size": 124967255,
+      "sha256": "5c1c109f5a9af93538031169d6aed4dd1be83b1a0e1abec2722ec74b3c4303cc",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-mac-arm64.zip",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-mac-x64.dmg",
+      "size": 135184736,
+      "sha256": "3e89023be1ce12c8df9079c0e2b1fbc3cef4878c39c03b03d0fed016382f690e",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-mac-x64.dmg",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-mac-x64.zip",
+      "size": 129279928,
+      "sha256": "78b3ce49789008f89160d768e0e0d732ed18ba4b5c01811643da1f1189267ed0",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-mac-x64.zip",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-win-x64-setup.exe",
+      "size": 129642534,
+      "sha256": "5f3873fd99075a857c95b8fd52ca7fde9c64ed62e79cfc1743d062fa87d2b6b6",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-win-x64-setup.exe",
+      "verified": true
+    },
+    {
+      "name": "CloudChat5-0.1.14-win-x64.zip",
+      "size": 162753248,
+      "sha256": "541a57851d2215dd554148bf6ecac530cb13b9e0e4e7dc78f56e26eccaa5c684",
+      "publicUrl": "https://github.com/BullerWilliam/CloudChat5-Release/releases/download/v0.1.14/CloudChat5-0.1.14-win-x64.zip",
+      "verified": true
+    }
+  ],
+  "totalBytes": 1070156089
+}
